@@ -7245,6 +7245,69 @@
         "D": 6
       },
       "new_entries": 1
+    },
+    {
+      "date": "2026-11-30",
+      "generated_at": "2026-11-30T11:27:40+08:00",
+      "top10": [
+        {
+          "rank": 1,
+          "full_name": "codecrafters-io/build-your-own-x",
+          "stars": 566428
+        },
+        {
+          "rank": 2,
+          "full_name": "sindresorhus/awesome",
+          "stars": 545022
+        },
+        {
+          "rank": 3,
+          "full_name": "public-apis/public-apis",
+          "stars": 502119
+        },
+        {
+          "rank": 4,
+          "full_name": "morluto/rea",
+          "stars": 483535
+        },
+        {
+          "rank": 5,
+          "full_name": "freeCodeCamp/freeCodeCamp",
+          "stars": 459745
+        },
+        {
+          "rank": 6,
+          "full_name": "EbookFoundation/free-programming-books",
+          "stars": 402486
+        },
+        {
+          "rank": 7,
+          "full_name": "openclaw/openclaw",
+          "stars": 395445
+        },
+        {
+          "rank": 8,
+          "full_name": "donnemartin/system-design-primer",
+          "stars": 379765
+        },
+        {
+          "rank": 9,
+          "full_name": "nilbuild/developer-roadmap",
+          "stars": 373041
+        },
+        {
+          "rank": 10,
+          "full_name": "jwasham/coding-interview-university",
+          "stars": 365203
+        }
+      ],
+      "grade_counts": {
+        "C": 60,
+        "A": 10,
+        "B": 24,
+        "D": 6
+      },
+      "new_entries": 0
     }
   ]
 }
